@@ -1,7 +1,7 @@
 name: "Pull Request: Title Check"
-# Run when a PR is opened, renamed or updated; pull_request_target so PRs from forks get a token too, no code is checked out
+# Run when a PR is opened, renamed or updated; pull_request because the check only reads the title, so the read-only token is enough
 on:
-  pull_request_target:
+  pull_request:
     types:
       - opened
       - edited
