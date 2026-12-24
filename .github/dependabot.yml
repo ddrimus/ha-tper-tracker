@@ -19,6 +19,9 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    # Must match the version pinned by the Home Assistant release under test, bump it by hand with the harness
+    ignore:
+      - dependency-name: habluetooth
     commit-message:
       prefix: chore
       include: scope
